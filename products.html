@@ -166,9 +166,10 @@
                 <p>Durable and adjustable weights for strength training.</p>
                 <p class="price">$50.00</p>
                 <div class="quantity">
-                    <input type="number" id="product1-quantity" value="1" min="1" max="10">
+                    <label for="product1-quantity">Quantity</label>
+                    <input type="number" id="product1-quantity" aria-label="Quantity for Dumbbells" value="1" min="1" max="10">
                 </div>
-                <button class="add-to-cart" onclick="addToCart('Dumbbells', 50, 'product1', document.getElementById('product1-quantity').value)">Add to Cart</button>
+                <button class="add-to-cart" aria-label="Add to Cart: Dumbbells" onclick="addToCart('Dumbbells', 50, 'product1', document.getElementById('product1-quantity').value)">Add to Cart</button>
             </div>
 
             <div class="product-item">
@@ -177,9 +178,10 @@
                 <p>High-quality bands for improving flexibility and strength.</p>
                 <p class="price">$25.00</p>
                 <div class="quantity">
-                    <input type="number" id="product2-quantity" value="1" min="1" max="10">
+                    <label for="product2-quantity">Quantity</label>
+                    <input type="number" id="product2-quantity" aria-label="Quantity for Resistance Bands" value="1" min="1" max="10">
                 </div>
-                <button class="add-to-cart" onclick="addToCart('Resistance Bands', 25, 'product2', document.getElementById('product2-quantity').value)">Add to Cart</button>
+                <button class="add-to-cart" aria-label="Add to Cart: Resistance Bands" onclick="addToCart('Resistance Bands', 25, 'product2', document.getElementById('product2-quantity').value)">Add to Cart</button>
             </div>
 
             <div class="product-item">
@@ -188,9 +190,10 @@
                 <p>Non-slip mat for yoga and stretching exercises.</p>
                 <p class="price">$20.00</p>
                 <div class="quantity">
-                    <input type="number" id="product3-quantity" value="1" min="1" max="10">
+                    <label for="product3-quantity">Quantity</label>
+                    <input type="number" id="product3-quantity" aria-label="Quantity for Yoga Mat" value="1" min="1" max="10">
                 </div>
-                <button class="add-to-cart" onclick="addToCart('Yoga Mat', 20, 'product3', document.getElementById('product3-quantity').value)">Add to Cart</button>
+                <button class="add-to-cart" aria-label="Add to Cart: Yoga Mat" onclick="addToCart('Yoga Mat', 20, 'product3', document.getElementById('product3-quantity').value)">Add to Cart</button>
             </div>
             <div class="product-item">
                 <img src="assets/images/product4.jpg" alt="Treadmill">
@@ -198,9 +201,10 @@
                 <p>High-quality treadmill for home workouts.</p>
                 <p class="price">$400.00</p>
                 <div class="quantity">
-                    <input type="number" id="product4-quantity" value="1" min="1" max="10">
+                    <label for="product4-quantity">Quantity</label>
+                    <input type="number" id="product4-quantity" aria-label="Quantity for Treadmill" value="1" min="1" max="10">
                 </div>
-                <button class="add-to-cart" onclick="addToCart('Treadmill', 400, 'product4', document.getElementById('product4-quantity').value, 'assets/images/product4.jpg')">Add to Cart</button>
+                <button class="add-to-cart" aria-label="Add to Cart: Treadmill" onclick="addToCart('Treadmill', 400, 'product4', document.getElementById('product4-quantity').value, 'assets/images/product4.jpg')">Add to Cart</button>
             </div>
             <div class="product-item">
                 <img src="assets/images/product5.jpg" alt="Kettlebell">
@@ -208,9 +212,10 @@
                 <p>Perfect for functional and strength training.</p>
                 <p class="price">$35.00</p>
                 <div class="quantity">
-                    <input type="number" id="product5-quantity" value="1" min="1" max="10">
+                    <label for="product5-quantity">Quantity</label>
+                    <input type="number" id="product5-quantity" aria-label="Quantity for Kettlebell" value="1" min="1" max="10">
                 </div>
-                <button class="add-to-cart" onclick="addToCart('Kettlebell', 35, 'product5', document.getElementById('product5-quantity').value, 'assets/images/product5.jpg')">Add to Cart</button>
+                <button class="add-to-cart" aria-label="Add to Cart: Kettlebell" onclick="addToCart('Kettlebell', 35, 'product5', document.getElementById('product5-quantity').value, 'assets/images/product5.jpg')">Add to Cart</button>
             </div>
         </div>
 
@@ -223,4 +228,4 @@
 
     <script src="js/product.js"></script> <!-- Link to separate JS file -->
 </body>
-</html> 
+</html>
