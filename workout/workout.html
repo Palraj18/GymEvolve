@@ -83,7 +83,15 @@
             gap: 20px;
         }
 
+        .option-item:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 4px;
+        }
+
         .option-item {
+            display: block;
+            color: inherit;
+            text-decoration: none;
             flex: 1;
             max-width: 250px;
             text-align: center;
@@ -139,14 +147,14 @@
     <main class="workout-container">
         <h2>Select Your Workout Type</h2>
         <div class="option-list">
-            <div class="option-item" onclick="window.location.href='equipment.html'">
-                <img src="../assets/images/equipment-workout.png" alt="With Equipment">
+            <a class="option-item" href="equipment.html">
+                <img src="../assets/images/equipment-workout.png" alt="">
                 <h3>With Equipment</h3>
-            </div>
-            <div class="option-item" onclick="window.location.href='no_equipment.html'">
-                <img src="../assets/images/no-equipment-workout.png" alt="Without Equipment">
+            </a>
+            <a class="option-item" href="no_equipment.html">
+                <img src="../assets/images/no-equipment-workout.png" alt="">
                 <h3>Without Equipment</h3>
-            </div>
+            </a>
         </div>
         <div style="text-align: center; margin-top: 30px;">
             <a href="../health_calculator.html" class="btn">Check Your Health with Our Health Calculator</a>
