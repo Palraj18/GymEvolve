@@ -81,7 +81,15 @@
             gap: 20px;
         }
 
+        .level-item:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 4px;
+        }
+
         .level-item {
+            display: block;
+            color: inherit;
+            text-decoration: none;
             flex: 1;
             max-width: 250px;
             text-align: center;
@@ -136,18 +144,18 @@
     <main class="diet-container">
         <h2>Select Your Diet Plan Level</h2>
         <div class="level-list">
-            <div class="level-item" onclick="window.location.href='beginner.html'">
-                <img src="../assets/images/beginner-icon.jpeg" alt="Beginner">
+            <a class="level-item" href="beginner.html">
+                <img src="../assets/images/beginner-icon.jpeg" alt="">
                 <h3>Beginner</h3>
-            </div>
-            <div class="level-item" onclick="window.location.href='intermediate.html'">
-                <img src="../assets/images/intermediate-icon.jpeg" alt="Intermediate">
+            </a>
+            <a class="level-item" href="intermediate.html">
+                <img src="../assets/images/intermediate-icon.jpeg" alt="">
                 <h3>Intermediate</h3>
-            </div>
-            <div class="level-item" onclick="window.location.href='advanced.html'">
-                <img src="../assets/images/advanced-icon.jpeg" alt="Advanced">
+            </a>
+            <a class="level-item" href="advanced.html">
+                <img src="../assets/images/advanced-icon.jpeg" alt="">
                 <h3>Advanced</h3>
-            </div>
+            </a>
         </div>
         <div style="text-align: center; margin-top: 30px;">
             <a href="../health_calculator.html" class="btn">Check Your Health with Our Health Calculator</a>
